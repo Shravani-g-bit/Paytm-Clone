@@ -1,0 +1,141 @@
+/* Background overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal box */
+.modal-box {
+  background: #fff;
+  width: 380px;
+  border-radius: 12px;
+  padding: 25px;
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #f2f2f2;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.tabs button.active {
+  background: #00baf2;
+  color: #fff;
+  border-radius: 6px;
+}
+
+/* Form */
+.form h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Input group */
+.input-group {
+  position: relative;
+  margin-bottom: 12px;
+}
+.input-group input {
+  width: 80%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+.input-group input:focus {
+  border-color: #00baf2;
+}
+.input-group .icon {
+  position: absolute;
+  top: 50%;
+  right: 26px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #777;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  background: #00baf2;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.3s;
+}
+.submit-btn:hover {
+  background: #0099cc;
+}
+
+/* Links */
+.links {
+  text-align: right;
+  margin: 10px 0;
+}
+.links a {
+  font-size: 13px;
+  color: #00baf2;
+  text-decoration: none;
+}
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* Info text */
+.info-text {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 8px;
+  color: #555;
+}
+.link {
+  color: #00baf2;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
